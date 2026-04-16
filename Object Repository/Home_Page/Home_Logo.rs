@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Home_Logo</name>
+   <tag></tag>
+   <elementGuidId>fc22fd1b-a458-46a2-942a-c8e67a3aa5f2</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='site-logo']/a/img</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>img[alt=&quot;Automation Practice Site&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#site-logo >> internal:role=link[name=&quot;Automation Practice Site&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>img</value>
+      <webElementGuid>a7dc885d-ffeb-4b44-9519-3b2549486023</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>src</name>
+      <type>Main</type>
+      <value>https://practice.automationtesting.in/wp-content/uploads/2017/01/color-logo-original.png</value>
+      <webElementGuid>43241860-036a-40e0-9bd7-19d1e49fb24d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>alt</name>
+      <type>Main</type>
+      <value>Automation Practice Site</value>
+      <webElementGuid>35368024-816b-42b8-8ea7-c7545f4a81ee</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>Automation Practice Site</value>
+      <webElementGuid>a4ad9b44-0192-46d0-9894-85cfa2326879</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;site-logo&quot;)/a[1]/img[1]</value>
+      <webElementGuid>6093f034-4a62-4991-b569-fab3a3a83e3d</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='site-logo']/a/img</value>
+      <webElementGuid>a16d5bec-7dd9-4ed9-a3c2-523e0499e06a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:img</name>
+      <type>Main</type>
+      <value>//img[@alt='Automation Practice Site']</value>
+      <webElementGuid>c80c52ef-b822-4965-8fa9-fc674d8043d5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//img</value>
+      <webElementGuid>c42a0f9a-667e-4f55-85d2-cd2fcfe7fe94</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//img[@src = 'https://practice.automationtesting.in/wp-content/uploads/2017/01/color-logo-original.png' and @alt = 'Automation Practice Site' and @title = 'Automation Practice Site']</value>
+      <webElementGuid>362c15fe-344f-495c-aa14-f3aa0078ad3e</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>LG001_Input0_Product_Qty</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>30edc93c-7920-4d6b-9c2a-325772b05263</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>f4591bbc-9726-4d2f-8d0d-66f849753d92</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'0'</defaultValue>
+      <description></description>
+      <id>f4591bbc-9726-4d2f-8d0d-66f849753d92</id>
+      <masked>false</masked>
+      <name>Qty_Input</name>
+   </variable>
+</TestCaseEntity>

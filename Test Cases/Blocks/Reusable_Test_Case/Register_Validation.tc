@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Register_Validation</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7fd89ac9-e537-434e-8ac7-5ff01f2a0583</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a3f6f88f-e0a9-4044-95c5-4f7410356a42</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Error: An account is already registered with your email address. Please login.'</defaultValue>
+      <description></description>
+      <id>a3f6f88f-e0a9-4044-95c5-4f7410356a42</id>
+      <masked>false</masked>
+      <name>Error_Msg</name>
+   </variable>
+</TestCaseEntity>

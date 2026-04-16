@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Login_Validation</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>12310b37-251f-4321-a8f6-41f99687a6af</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>5002012a-cca3-49c5-907b-f1b6db7292ad</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Error: A user could not be found with this email address.'</defaultValue>
+      <description></description>
+      <id>5002012a-cca3-49c5-907b-f1b6db7292ad</id>
+      <masked>false</masked>
+      <name>Error_Msg</name>
+   </variable>
+</TestCaseEntity>

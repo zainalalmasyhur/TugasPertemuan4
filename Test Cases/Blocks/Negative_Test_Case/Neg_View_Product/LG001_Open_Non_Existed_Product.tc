@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>LG001_Open_Non_Existed_Product</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>26c4ca78-e270-49ab-adf0-decaedf7f0ae</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>0202ae2c-2b8d-4193-ac0d-2bfebd81de13</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a5cf8c09-6537-409d-bb88-bb354eed5a13</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'404'</defaultValue>
+      <description></description>
+      <id>0202ae2c-2b8d-4193-ac0d-2bfebd81de13</id>
+      <masked>false</masked>
+      <name>ErrMsg</name>
+   </variable>
+   <variable>
+      <defaultValue>'https://practice.automationtesting.in/product/functional-programming5/'</defaultValue>
+      <description></description>
+      <id>a5cf8c09-6537-409d-bb88-bb354eed5a13</id>
+      <masked>false</masked>
+      <name>Prod_Url</name>
+   </variable>
+</TestCaseEntity>

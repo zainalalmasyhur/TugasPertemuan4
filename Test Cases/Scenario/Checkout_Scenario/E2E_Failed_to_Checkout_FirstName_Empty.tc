@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>E2E_Failed_to_Checkout_FirstName_Empty</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ae4ad42a-b0cf-47a0-8dda-b359df969d3e</testCaseGuid>
+</TestCaseEntity>

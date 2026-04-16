@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>LG001_Open_Cart_When_Item_More_Than_0</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d2809197-e569-450c-b6f0-66a93d7db7ce</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>c9f5fb6a-6f92-4284-a83c-c8311a22baf4</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'1'</defaultValue>
+      <description></description>
+      <id>c9f5fb6a-6f92-4284-a83c-c8311a22baf4</id>
+      <masked>false</masked>
+      <name>Qty_Input</name>
+   </variable>
+</TestCaseEntity>

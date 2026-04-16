@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>E2E_Login_With_Unregistered_Account</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2cb5e675-106d-4c2a-8c7f-4b1019cd01a4</testCaseGuid>
+</TestCaseEntity>

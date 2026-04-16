@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>LG001_Succes_To_View_Product</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7024202d-f5ac-49af-a165-4ce848e6bec3</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>bcee233d-4563-4b46-a85b-99e3040e0044</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Android Quick Start Guide'</defaultValue>
+      <description></description>
+      <id>bcee233d-4563-4b46-a85b-99e3040e0044</id>
+      <masked>false</masked>
+      <name>Title</name>
+   </variable>
+</TestCaseEntity>

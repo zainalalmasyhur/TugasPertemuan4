@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>LG001_Register_Success</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1bf603ec-688a-4f11-b960-0402f6ccb66d</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>e4b11459-17f2-4b10-a9bd-89fbd9d0a2f1</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'UJCI+RZgteDDfrMIwquzEQ=='</defaultValue>
+      <description></description>
+      <id>e4b11459-17f2-4b10-a9bd-89fbd9d0a2f1</id>
+      <masked>false</masked>
+      <name>Pass</name>
+   </variable>
+</TestCaseEntity>

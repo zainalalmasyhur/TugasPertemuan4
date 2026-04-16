@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>LG001_Register_With_Registered_Account</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a3c171a5-5b92-4f1f-9e2a-2b5c521ffccd</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a8964915-415d-43cd-958d-43e56b174fcd</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>e4b11459-17f2-4b10-a9bd-89fbd9d0a2f1</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Utun12@gmail.com'</defaultValue>
+      <description></description>
+      <id>a8964915-415d-43cd-958d-43e56b174fcd</id>
+      <masked>false</masked>
+      <name>Email</name>
+   </variable>
+   <variable>
+      <defaultValue>'UJCI+RZgteDDfrMIwquzEQ=='</defaultValue>
+      <description></description>
+      <id>e4b11459-17f2-4b10-a9bd-89fbd9d0a2f1</id>
+      <masked>false</masked>
+      <name>Pass</name>
+   </variable>
+</TestCaseEntity>

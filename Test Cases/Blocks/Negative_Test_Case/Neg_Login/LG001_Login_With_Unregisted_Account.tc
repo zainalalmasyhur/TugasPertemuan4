@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>LG001_Login_With_Unregisted_Account</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ec301f3c-3c64-4b1f-92b3-101c8bcf6417</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>ecc639b1-55f0-445d-835f-9f5c1bf5ee42</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>ad65a3f1-ad5e-4614-8444-2dea30999e75</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'UtunUtun@gmail.com'</defaultValue>
+      <description></description>
+      <id>ecc639b1-55f0-445d-835f-9f5c1bf5ee42</id>
+      <masked>false</masked>
+      <name>Email</name>
+   </variable>
+   <variable>
+      <defaultValue>'UrWi1s+xy0os71QpA+9UvA=='</defaultValue>
+      <description></description>
+      <id>ad65a3f1-ad5e-4614-8444-2dea30999e75</id>
+      <masked>false</masked>
+      <name>Pass</name>
+   </variable>
+</TestCaseEntity>

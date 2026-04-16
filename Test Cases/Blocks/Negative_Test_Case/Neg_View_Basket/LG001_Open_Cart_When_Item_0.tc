@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>LG001_Open_Cart_When_Item_0</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f5275777-7106-4ff4-a2bb-7853e84d9404</testCaseGuid>
+</TestCaseEntity>

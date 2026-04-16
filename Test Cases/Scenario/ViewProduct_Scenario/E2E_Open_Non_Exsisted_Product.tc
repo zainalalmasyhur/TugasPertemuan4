@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>E2E_Open_Non_Exsisted_Product</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>94cccdc6-6f7f-4cb4-978b-9586dd6fafb1</testCaseGuid>
+</TestCaseEntity>
